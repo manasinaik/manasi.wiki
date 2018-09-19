@@ -1,4 +1,4 @@
-![.png](https://github.com/manasinaik/manasi/blob/master/Ubuntu%2064-bit-2018-09-19-14-40-48.png)Welcome to the manasi wiki!
+![.png](https://github.com/manasinaik/manasi/blob/master/Ubuntu%2064-bit-2018-09-19-14-44-09.png)![.png](https://github.com/manasinaik/manasi/blob/master/Ubuntu%2064-bit-2018-09-19-14-40-48.png)Welcome to the manasi wiki!
 Welcome to the unix wiki!
 
 command name: gzip
